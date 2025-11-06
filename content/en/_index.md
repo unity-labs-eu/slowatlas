@@ -1,5 +1,5 @@
 ---
-title: Goldydocs
+title: Slow Atlas
 ---
 
 {{< blocks/cover title="Slow Atlas: A different kind of travel is possible!" image_anchor="top" height="full" >}}
