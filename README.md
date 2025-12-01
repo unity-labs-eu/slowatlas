@@ -1,12 +1,3 @@
-¡Excelente idea\! Un `README.md` bien estructurado para inversores y desarrolladores es clave para un proyecto de código abierto o que busca financiación. Debe ser directo, profesional y destacar los elementos de la propuesta de valor y la pila tecnológica.
-
-Aquí tienes una propuesta de `README.md` con el tono profesional que has estado buscando:
-
------
-
-## 🌎 README.md para Slow Atlas
-
-```markdown
 # 🗺️ Slow Atlas
 
 **Slow Atlas** es una plataforma de viajes consciente diseñada para combatir la masificación turística (*overtourism*) y fomentar el intercambio auténtico entre viajeros y comunidades locales.
@@ -74,4 +65,3 @@ Estamos abiertos a la colaboración de desarrolladores y a conversaciones con po
 **Web del Proyecto:** https://www.youtube.com/watch?v=0Ype7dHftr8
 
 ---
-```
