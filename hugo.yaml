@@ -4,7 +4,7 @@ title: Slow Atlas
 # cSpell:ignore goldmark github hugo readingtime docsy subdir lastmod pygments linenos catmullrom norsk gu
 
 # Language settings
-contentDir: content/en
+# contentDir: content
 defaultContentLanguage: en
 defaultContentLanguageInSubdir: false
 # Useful when translating.
@@ -48,14 +48,13 @@ languages:
     languageName: English
     title: Slow Atlas
     params:
-      description: A different kind of travel is possible!
+      description: The map for traveling slower and living more.
   # cSpell:disable
   es:
     languageName: Español
-    contentDir: content/es
     title: Slow Atlas
     params:
-      description: ¡Una manera de viajar diferente es posible!
+      description: El mapa para viajar más lento y vivir más.
       time_format_default: 02.01.2006
       time_format_blog: 02.01.2006
 
