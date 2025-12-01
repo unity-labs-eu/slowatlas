@@ -68,6 +68,7 @@ El desarrollo se enfoca en la automatización de datos, la monetización y la ex
 Estamos abiertos a la colaboración de desarrolladores y a conversaciones con potenciales inversores que compartan nuestra visión de un turismo más ético y sostenible.
 
 **Contacto:** [hello@unity-labs.eu]
+
 **Web del Proyecto:** https://slowatlas.info
 
 ---
