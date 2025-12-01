@@ -13,7 +13,7 @@ keywords:
 {{< blocks/cover title="Slow Atlas: El mapa para viajar más lento y vivir más." image_anchor="top" height="full" >}}
 <p class="lead mt-3">Viaja con el corazón, conecta con el mundo. Revelamos destinos lejos de la saturación.</p>
 
-<a class="btn btn-lg btn-success me-3 mb-4" href="#seccion-mision">
+<a class="btn btn-lg btn-success me-3 mb-4" href="#-nuestra-misión-recuperando-la-esencia-del-viaje">
   Descubre el Porpósito <i class="fas fa-arrow-alt-circle-down ms-2"></i>
 </a>
 <a class="btn btn-lg btn-light me-3 mb-4" href="#lista-espera">

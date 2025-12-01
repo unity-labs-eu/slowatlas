@@ -13,7 +13,7 @@ keywords:
 {{< blocks/cover title="Slow Atlas: The map for traveling slower and living more." image_anchor="top" height="full" >}}
 <p class="lead mt-3">Travel with heart, connect with the world. We reveal destinations far from saturation.</p>
 
-<a class="btn btn-lg btn-success me-3 mb-4" href="#mission-section">
+<a class="btn btn-lg btn-success me-3 mb-4" href="#-our-mission-reclaiming-the-human-essence-of-travel">
   Discover Our Purpose <i class="fas fa-arrow-alt-circle-down ms-2"></i>
 </a>
 <a class="btn btn-lg btn-light me-3 mb-4" href="#waitlist">
